@@ -80,6 +80,7 @@
         lineStyle: { width: 2, type: 'dashed' },
         symbol: 'circle',
         symbolSize: 8,
+        connectNulls: true,
         label: { show: true, position: 'top', color: ink, fontSize: 11, fontWeight: 'bold', formatter: '{c}%' }
       }
     ],
